@@ -2,14 +2,14 @@
 import os
 from pathlib import Path
 
-TITLE = "Scratched Steel, Raking Light, One Coin for Scale"
+TITLE = "Mid-Action at Dusk, Foreground Framing the Left Third"
 LINE1 = (
-    "[product] on scratched steel, raking side light, label facing camera, "
-    "one coin beside it for scale, tools blurred behind at f/2.8"
+    "[character] mid-action in [place], low angle, foreground object "
+    "framing the left third, dusk practical lights, weather on clothes"
 )
 LINE2 = (
-    "Pin this detail: a fingerprint smudge crossing the label's first "
-    "letter, catching the side light."
+    "Pin this detail: rain beading on one shoulder only, the dry shoulder "
+    "turned toward the lit doorway."
 )
 ENTRY = LINE1 + "\n" + LINE2
 
