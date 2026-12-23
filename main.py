@@ -2,14 +2,14 @@
 import os
 from pathlib import Path
 
-TITLE = "Mid-Action at Dusk, Foreground Framing the Left Third"
+TITLE = "One Light, Three Layers, One Untied Shoelace"
 LINE1 = (
-    "[character] mid-action in [place], low angle, foreground object "
-    "framing the left third, dusk practical lights, weather on clothes"
+    "[subject] doing [verb] in [place], one light source, foreground, "
+    "middle and background layers, one accent color, one imperfection"
 )
 LINE2 = (
-    "Pin this detail: rain beading on one shoulder only, the dry shoulder "
-    "turned toward the lit doorway."
+    "Pin the imperfection: a single untied shoelace dragging through a "
+    "puddle, leaving a wet comma behind it."
 )
 ENTRY = LINE1 + "\n" + LINE2
 
