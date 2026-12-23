@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/Frrostless/makefun-imageprompt-1223/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 [![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/Frrostless/makefun-imageprompt-1223/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
-Window Light, Plain Wall, One Color Three Times — one image prompt that always works, in two lines.
+Scratched Steel, Raking Light, One Coin for Scale — one image prompt that always works, in two lines.
 
 ## Run it
 
